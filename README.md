@@ -13,6 +13,8 @@ The interesting parts were the async queue boundary (OTel has no native mechanis
 
 Runs locally with `docker-compose up`. Deploys to AWS ECS + Lambda via Terraform.
 
+https://github.com/user-attachments/assets/3bf44092-cd8f-4122-9bcc-7cefb0f5d6e5
+
 ---
 
 ## Stack
